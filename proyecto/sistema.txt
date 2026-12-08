@@ -1,3 +1,7 @@
 nombre completo: yheimy llanos venegas 
 sistema informatico: sistema de control de asistencia EOF
 pwd
+Requerimientos funcionales:
+1. RF01: Registrar y autenticar usuarios con roles.
+2. RF02: Registrar entradas y salidas del sistema.
+3. RF03: Generar reportes en formato PDF O Exel.
